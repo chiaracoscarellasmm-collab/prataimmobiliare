@@ -10225,5 +10225,112 @@
         "height": 2000
       }
     ]
+  },
+  {
+    "id": "NV-274",
+    "slug": "nv-274",
+    "title": "Ampio locale commerciale in vendita a Prata",
+    "visible": true,
+    "status": "Disponibile",
+    "transactionType": "vendita",
+    "propertyType": "Locale commerciale",
+    "publicationDate": null,
+    "featuredHome": false,
+    "homeOrder": null,
+    "usafEligible": false,
+    "newDevelopment": false,
+    "projectName": null,
+    "location": {
+      "comune": "Prata di Pordenone",
+      "provincia": "Pordenone",
+      "zona": null,
+      "address": null,
+      "showAddress": false
+    },
+    "price": 260000,
+    "priceOnRequest": false,
+    "monthlyRent": null,
+    "monthlyCondoFees": null,
+    "surface": 121,
+    "bedrooms": null,
+    "bathrooms": 3,
+    "floor": null,
+    "buildingFloors": null,
+    "constructionYear": null,
+    "energy": {
+      "class": "E",
+      "ipe": 133.27
+    },
+    "garage": false,
+    "garageType": null,
+    "parkingSpot": false,
+    "parkingSpotCovered": false,
+    "garden": false,
+    "gardenSurface": null,
+    "terrace": false,
+    "terraceSurface": null,
+    "balcony": false,
+    "porch": true,
+    "porchSurface": 15,
+    "elevator": false,
+    "cellar": false,
+    "airConditioning": false,
+    "furnished": false,
+    "photovoltaic": false,
+    "pool": false,
+    "heating": null,
+    "otherFeatures": [
+      "Locale commerciale",
+      "Ottima visibilità su strada",
+      "Cinque vetrine",
+      "121 mq",
+      "Ampio spazio vendita",
+      "Magazzino",
+      "Ripostiglio",
+      "Tre servizi igienici",
+      "Altezza interna di 3 metri",
+      "Porticato esterno di 15 mq",
+      "Ampia disponibilità di parcheggio",
+      "Classe energetica E"
+    ],
+    "shortDescription": "Locale commerciale di 121 mq in vendita a Prata di Pordenone, con cinque vetrine, ottima visibilità su strada, porticato e ampio parcheggio.",
+    "description": "A Prata di Pordenone, in posizione strategica e con ottima visibilità su strada, proponiamo in vendita un ampio locale commerciale di 121 mq, caratterizzato da cinque vetrine che garantiscono luminosità agli ambienti e un'eccellente esposizione.\n\nL'immobile presenta spazi interni ampi e versatili, facilmente adattabili a diverse tipologie di attività commerciali e professionali.\n\nCaratteristiche principali: superficie complessiva di 121 mq, ampio spazio vendita, magazzino e ripostiglio, tre servizi igienici, cinque vetrine, altezza interna di 3 metri, ampio porticato esterno di 15 mq e ampia disponibilità di parcheggio.\n\nLa visibilità su strada, la comodità di parcheggio e la generosa metratura rendono questa proposta particolarmente interessante per chi desidera avviare o trasferire la propria attività commerciale.\n\nClasse energetica E (133,27 kWh/m² anno).\n\nContattaci per maggiori informazioni o per fissare una visita.",
+    "videoUrl": null,
+    "seo": {
+      "title": null,
+      "description": null
+    },
+    "coverImage": {
+      "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/nv-274/01.webp",
+      "alt": "Ampio locale commerciale in vendita a Prata",
+      "width": 1448,
+      "height": 1086
+    },
+    "images": [
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/nv-274/01.webp",
+        "alt": "Ampio locale commerciale in vendita a Prata",
+        "width": 1448,
+        "height": 1086
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/nv-274/02.webp",
+        "alt": "Ampio locale commerciale in vendita a Prata",
+        "width": 1448,
+        "height": 1086
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/nv-274/03.webp",
+        "alt": "Ampio locale commerciale in vendita a Prata",
+        "width": 1448,
+        "height": 1086
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/nv-274/04.webp",
+        "alt": "Ampio locale commerciale in vendita a Prata",
+        "width": 1448,
+        "height": 1086
+      }
+    ]
   }
 ]
