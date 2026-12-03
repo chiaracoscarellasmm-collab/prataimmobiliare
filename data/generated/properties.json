@@ -10060,5 +10060,170 @@
         "height": 1280
       }
     ]
+  },
+  {
+    "id": "A-283",
+    "slug": "a-283",
+    "title": "Mini appartamento in vendita a Prata",
+    "visible": true,
+    "status": "Disponibile",
+    "transactionType": "vendita",
+    "propertyType": "Appartamento",
+    "publicationDate": null,
+    "featuredHome": false,
+    "homeOrder": null,
+    "usafEligible": false,
+    "newDevelopment": false,
+    "projectName": null,
+    "location": {
+      "comune": "Prata di Pordenone",
+      "provincia": "Pordenone",
+      "zona": "Centro",
+      "address": null,
+      "showAddress": false
+    },
+    "price": 105000,
+    "priceOnRequest": false,
+    "monthlyRent": null,
+    "monthlyCondoFees": null,
+    "surface": 51,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "floor": "Piano terzo",
+    "buildingFloors": null,
+    "constructionYear": 1997,
+    "energy": null,
+    "garage": false,
+    "garageType": null,
+    "parkingSpot": true,
+    "parkingSpotCovered": true,
+    "garden": false,
+    "gardenSurface": null,
+    "terrace": true,
+    "terraceSurface": 9,
+    "balcony": false,
+    "porch": false,
+    "porchSurface": null,
+    "elevator": true,
+    "cellar": true,
+    "airConditioning": false,
+    "furnished": false,
+    "photovoltaic": false,
+    "pool": false,
+    "heating": null,
+    "otherFeatures": [
+      "Mini appartamento",
+      "Zona centrale",
+      "Terzo piano con ascensore",
+      "Edificio del 1997 ben tenuto",
+      "Ingresso con angolo cottura open space",
+      "Disimpegno",
+      "Camera matrimoniale",
+      "Ampio terrazzo di 9,37 mq",
+      "Cantina di 4,90 mq inclusa",
+      "Posto auto coperto di 12 mq incluso",
+      "Locato, libero da maggio 2027",
+      "Ideale come investimento o prima casa",
+      "Classe energetica in corso"
+    ],
+    "shortDescription": "Mini appartamento di 51 mq in vendita nel centro di Prata di Pordenone, al terzo piano con ascensore, terrazzo, cantina e posto auto coperto.",
+    "description": "Proponiamo in vendita un luminoso mini appartamento situato al terzo piano con ascensore, in un edificio del 1997 ben tenuto, posizionato nel cuore di Prata di Pordenone.\n\nLa soluzione si compone di ingresso con angolo cottura in open space, disimpegno, camera matrimoniale, bagno e un ampio terrazzo. Completano la proprietà una cantina e un posto auto coperto singolo, entrambi inclusi nel prezzo.\n\nSuperfici: appartamento 51,09 mq, terrazzo 9,37 mq, posto auto 12 mq, cantina 4,90 mq.\n\nL'immobile è attualmente locato e si rende libero da maggio 2027, rappresentando un'ottima opportunità sia per chi cerca un investimento redditizio nel breve periodo, sia per chi desidera acquistare la propria prima casa con anticipo.\n\nCertificazione energetica in fase di redazione.",
+    "videoUrl": null,
+    "seo": {
+      "title": null,
+      "description": null
+    },
+    "coverImage": {
+      "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-283/01.webp",
+      "alt": "Mini appartamento in vendita a Prata",
+      "width": 1448,
+      "height": 1086
+    },
+    "images": [
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-283/01.webp",
+        "alt": "Mini appartamento in vendita a Prata",
+        "width": 1448,
+        "height": 1086
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-283/02.webp",
+        "alt": "Mini appartamento in vendita a Prata",
+        "width": 1448,
+        "height": 1086
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-283/03.webp",
+        "alt": "Mini appartamento in vendita a Prata",
+        "width": 2000,
+        "height": 1500
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-283/04.webp",
+        "alt": "Mini appartamento in vendita a Prata",
+        "width": 2000,
+        "height": 1500
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-283/05.webp",
+        "alt": "Mini appartamento in vendita a Prata",
+        "width": 2000,
+        "height": 1500
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-283/06.webp",
+        "alt": "Mini appartamento in vendita a Prata",
+        "width": 2000,
+        "height": 1500
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-283/07.webp",
+        "alt": "Mini appartamento in vendita a Prata",
+        "width": 2000,
+        "height": 1500
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-283/08.webp",
+        "alt": "Mini appartamento in vendita a Prata",
+        "width": 2000,
+        "height": 1500
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-283/09.webp",
+        "alt": "Mini appartamento in vendita a Prata",
+        "width": 2000,
+        "height": 1500
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-283/10.webp",
+        "alt": "Mini appartamento in vendita a Prata",
+        "width": 1086,
+        "height": 1448
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-283/11.webp",
+        "alt": "Mini appartamento in vendita a Prata",
+        "width": 1086,
+        "height": 1448
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-283/12.webp",
+        "alt": "Mini appartamento in vendita a Prata",
+        "width": 1500,
+        "height": 2000
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-283/13.webp",
+        "alt": "Mini appartamento in vendita a Prata",
+        "width": 1500,
+        "height": 2000
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-283/14.webp",
+        "alt": "Mini appartamento in vendita a Prata",
+        "width": 1500,
+        "height": 2000
+      }
+    ]
   }
 ]
