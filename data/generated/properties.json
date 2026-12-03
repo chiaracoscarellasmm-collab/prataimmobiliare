@@ -10332,5 +10332,129 @@
         "height": 1086
       }
     ]
+  },
+  {
+    "id": "A-358",
+    "slug": "a-358",
+    "title": "Trilocale di nuova costruzione in vendita a Brugnera",
+    "visible": true,
+    "status": "Disponibile",
+    "transactionType": "vendita",
+    "propertyType": "Appartamento",
+    "publicationDate": null,
+    "featuredHome": false,
+    "homeOrder": null,
+    "usafEligible": false,
+    "newDevelopment": true,
+    "projectName": "Borgo Rose",
+    "location": {
+      "comune": "Brugnera",
+      "provincia": "Pordenone",
+      "zona": null,
+      "address": null,
+      "showAddress": false
+    },
+    "price": 290000,
+    "priceOnRequest": false,
+    "monthlyRent": null,
+    "monthlyCondoFees": null,
+    "surface": 86,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "floor": "1° piano",
+    "buildingFloors": null,
+    "constructionYear": 2026,
+    "energy": {
+      "class": "A4",
+      "ipe": null
+    },
+    "garage": true,
+    "garageType": "Garage doppio di 31 mq",
+    "parkingSpot": false,
+    "parkingSpotCovered": false,
+    "garden": false,
+    "gardenSurface": null,
+    "terrace": true,
+    "terraceSurface": 17,
+    "balcony": false,
+    "porch": false,
+    "porchSurface": null,
+    "elevator": false,
+    "cellar": false,
+    "airConditioning": false,
+    "furnished": false,
+    "photovoltaic": false,
+    "pool": false,
+    "heating": "Pompa di calore",
+    "otherFeatures": [
+      "Borgo delle Rose",
+      "Nuova costruzione",
+      "Consegna marzo 2027",
+      "Pompa di calore",
+      "Ultimi appartamenti disponibili",
+      "Primo piano",
+      "Palazzina di sole 4 unità",
+      "86 mq commerciali",
+      "Open space con angolo cottura",
+      "Terrazzo coperto di 17 mq",
+      "Camera matrimoniale",
+      "Camera doppia",
+      "Bagno finestrato",
+      "Lavanderia",
+      "Garage doppio di 31 mq",
+      "Predisposizione colonnina di ricarica",
+      "Classe energetica A4"
+    ],
+    "shortDescription": "Trilocale di 86 mq in Classe A4 a Brugnera, nella residenza Borgo delle Rose: primo piano, terrazzo coperto di 17 mq e garage doppio.",
+    "description": "Ultimi appartamenti disponibili, consegna marzo 2027.\n\nProponiamo in vendita, all'interno del nuovo ed esclusivo complesso residenziale \"Borgo delle Rose\" a Brugnera, un appartamento trilocale di 86 m² commerciali, situato al primo piano in una palazzina di sole 4 unità abitative. L'immobile, caratterizzato da un'elevata efficienza energetica, rappresenta una sintesi ideale tra design contemporaneo, comfort acustico e sostenibilità.\n\nZona living: ampia area open space composta da soggiorno, zona pranzo e angolo cottura. L'ambiente gode di un'ottima illuminazione naturale grazie all'ampia vetrata con accesso diretto al terrazzo coperto di 17 m², perfetto per il prolungamento outdoor della zona giorno.\n\nZona notte: disimpegno che accede a una camera matrimoniale, una seconda camera doppia e un bagno padronale finestrato, dotato di finiture di alto standing.\n\nServizi: lavanderia di servizio dedicata, adiacente alla zona giorno, ottimizzata per garantire la massima funzionalità domestica.\n\nLa proprietà include un garage doppio di 31 m² al piano terra, dimensionato per ospitare due veicoli e dotabile di colonnina di ricarica per auto elettriche.\n\nRiscaldamento a pompa di calore. Classe energetica A4, garanzia di minimi consumi e massimo comfort termico.\n\nIl complesso \"Borgo delle Rose\" si distingue per l'alta qualità dei materiali utilizzati e per la cura dei dettagli costruttivi. La consegna è prevista a marzo 2027.",
+    "videoUrl": null,
+    "seo": {
+      "title": null,
+      "description": null
+    },
+    "coverImage": {
+      "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-358/01.webp",
+      "alt": "Trilocale di nuova costruzione in vendita a Brugnera",
+      "width": 1086,
+      "height": 1448
+    },
+    "images": [
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-358/01.webp",
+        "alt": "Trilocale di nuova costruzione in vendita a Brugnera",
+        "width": 1086,
+        "height": 1448
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-358/02.webp",
+        "alt": "Trilocale di nuova costruzione in vendita a Brugnera",
+        "width": 1086,
+        "height": 1448
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-358/03.webp",
+        "alt": "Trilocale di nuova costruzione in vendita a Brugnera",
+        "width": 1448,
+        "height": 1086
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-358/04.webp",
+        "alt": "Trilocale di nuova costruzione in vendita a Brugnera",
+        "width": 1448,
+        "height": 1086
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-358/05.webp",
+        "alt": "Trilocale di nuova costruzione in vendita a Brugnera",
+        "width": 1086,
+        "height": 1448
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-358/06.webp",
+        "alt": "Trilocale di nuova costruzione in vendita a Brugnera",
+        "width": 1448,
+        "height": 1086
+      }
+    ]
   }
 ]
