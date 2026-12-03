@@ -1836,45 +1836,45 @@
     "coverImage": {
       "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-123/01.webp",
       "alt": "Mini in vendita a Prata",
-      "width": 640,
-      "height": 480
+      "width": 960,
+      "height": 1280
     },
     "images": [
       {
         "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-123/01.webp",
         "alt": "Mini in vendita a Prata",
-        "width": 640,
-        "height": 480
+        "width": 960,
+        "height": 1280
       },
       {
         "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-123/02.webp",
         "alt": "Mini in vendita a Prata",
-        "width": 1280,
-        "height": 960
+        "width": 960,
+        "height": 1280
       },
       {
         "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-123/03.webp",
         "alt": "Mini in vendita a Prata",
-        "width": 480,
-        "height": 640
+        "width": 960,
+        "height": 1280
       },
       {
         "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-123/04.webp",
         "alt": "Mini in vendita a Prata",
-        "width": 1280,
-        "height": 960
+        "width": 960,
+        "height": 1280
       },
       {
         "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-123/05.webp",
         "alt": "Mini in vendita a Prata",
-        "width": 1280,
-        "height": 960
+        "width": 960,
+        "height": 1280
       },
       {
         "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-123/06.webp",
         "alt": "Mini in vendita a Prata",
-        "width": 640,
-        "height": 480
+        "width": 960,
+        "height": 1280
       },
       {
         "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-123/07.webp",
@@ -1884,6 +1884,90 @@
       },
       {
         "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-123/08.webp",
+        "alt": "Mini in vendita a Prata",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-123/09.webp",
+        "alt": "Mini in vendita a Prata",
+        "width": 1280,
+        "height": 960
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-123/10.webp",
+        "alt": "Mini in vendita a Prata",
+        "width": 1280,
+        "height": 960
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-123/11.webp",
+        "alt": "Mini in vendita a Prata",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-123/12.webp",
+        "alt": "Mini in vendita a Prata",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-123/13.webp",
+        "alt": "Mini in vendita a Prata",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-123/14.webp",
+        "alt": "Mini in vendita a Prata",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-123/15.webp",
+        "alt": "Mini in vendita a Prata",
+        "width": 1280,
+        "height": 960
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-123/16.webp",
+        "alt": "Mini in vendita a Prata",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-123/17.webp",
+        "alt": "Mini in vendita a Prata",
+        "width": 1280,
+        "height": 960
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-123/18.webp",
+        "alt": "Mini in vendita a Prata",
+        "width": 1280,
+        "height": 960
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-123/19.webp",
+        "alt": "Mini in vendita a Prata",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-123/20.webp",
+        "alt": "Mini in vendita a Prata",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-123/21.webp",
+        "alt": "Mini in vendita a Prata",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-123/22.webp",
         "alt": "Mini in vendita a Prata",
         "width": 960,
         "height": 1280
