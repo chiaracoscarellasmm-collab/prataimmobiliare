@@ -9877,5 +9877,160 @@
         "height": 960
       }
     ]
+  },
+  {
+    "id": "A-585",
+    "slug": "a-585",
+    "title": "Appartamento arredato in vendita a Pordenone",
+    "visible": true,
+    "status": "Disponibile",
+    "transactionType": "vendita",
+    "propertyType": "Appartamento",
+    "publicationDate": null,
+    "featuredHome": false,
+    "homeOrder": null,
+    "usafEligible": false,
+    "newDevelopment": false,
+    "projectName": null,
+    "location": {
+      "comune": "Pordenone",
+      "provincia": "Pordenone",
+      "zona": "Vallenoncello",
+      "address": null,
+      "showAddress": false
+    },
+    "price": 142000,
+    "priceOnRequest": false,
+    "monthlyRent": null,
+    "monthlyCondoFees": null,
+    "surface": 62,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "floor": "Piano primo",
+    "buildingFloors": null,
+    "constructionYear": 2000,
+    "energy": {
+      "class": "C",
+      "ipe": null
+    },
+    "garage": true,
+    "garageType": null,
+    "parkingSpot": false,
+    "parkingSpotCovered": false,
+    "garden": false,
+    "gardenSurface": null,
+    "terrace": true,
+    "terraceSurface": null,
+    "balcony": false,
+    "porch": false,
+    "porchSurface": null,
+    "elevator": false,
+    "cellar": true,
+    "airConditioning": false,
+    "furnished": true,
+    "photovoltaic": false,
+    "pool": false,
+    "heating": "Autonomo",
+    "otherFeatures": [
+      "Località Vallenoncello",
+      "62 mq commerciali",
+      "Palazzina del 2000",
+      "Primo e ultimo piano",
+      "Arredato",
+      "Zona giorno open space",
+      "Camera matrimoniale",
+      "Cameretta",
+      "Terrazzo con vano centrale termica esterno",
+      "Cantina",
+      "Garage",
+      "Scoperto condominiale",
+      "Comodi parcheggi",
+      "Riscaldamento autonomo",
+      "Minime spese condominiali",
+      "Classe energetica C",
+      "Locato con contratto in essere",
+      "Ideale per investimento"
+    ],
+    "shortDescription": "Appartamento arredato di 62 mq in vendita a Pordenone, località Vallenoncello, al primo e ultimo piano, con terrazzo, cantina e garage. Già locato.",
+    "description": "A Pordenone, in località Vallenoncello, in palazzina del 2000, proponiamo in vendita un appartamento arredato al primo e ultimo piano, con scoperto condominiale e comodi parcheggi, già a reddito con contratto di locazione in essere.\n\nIngresso su zona giorno open space con cucina, soggiorno e pranzo. Camera matrimoniale, cameretta e bagno. Terrazzo con vano centrale termica esterno.\n\nCompletano la proprietà una cantina e un garage.\n\nRiscaldamento autonomo e minime spese condominiali. Classe energetica C.",
+    "videoUrl": null,
+    "seo": {
+      "title": null,
+      "description": null
+    },
+    "coverImage": {
+      "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-585/01.webp",
+      "alt": "Appartamento arredato in vendita a Pordenone",
+      "width": 1280,
+      "height": 960
+    },
+    "images": [
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-585/01.webp",
+        "alt": "Appartamento arredato in vendita a Pordenone",
+        "width": 1280,
+        "height": 960
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-585/02.webp",
+        "alt": "Appartamento arredato in vendita a Pordenone",
+        "width": 1280,
+        "height": 960
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-585/03.webp",
+        "alt": "Appartamento arredato in vendita a Pordenone",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-585/04.webp",
+        "alt": "Appartamento arredato in vendita a Pordenone",
+        "width": 1280,
+        "height": 960
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-585/05.webp",
+        "alt": "Appartamento arredato in vendita a Pordenone",
+        "width": 1280,
+        "height": 960
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-585/06.webp",
+        "alt": "Appartamento arredato in vendita a Pordenone",
+        "width": 1280,
+        "height": 960
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-585/07.webp",
+        "alt": "Appartamento arredato in vendita a Pordenone",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-585/08.webp",
+        "alt": "Appartamento arredato in vendita a Pordenone",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-585/09.webp",
+        "alt": "Appartamento arredato in vendita a Pordenone",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-585/10.webp",
+        "alt": "Appartamento arredato in vendita a Pordenone",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-585/11.webp",
+        "alt": "Appartamento arredato in vendita a Pordenone",
+        "width": 960,
+        "height": 1280
+      }
+    ]
   }
 ]
