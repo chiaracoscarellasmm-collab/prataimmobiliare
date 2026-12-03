@@ -8039,12 +8039,12 @@
     ]
   },
   {
-    "id": "A-558",
-    "slug": "a-558",
-    "title": "Splendido Appartamento mansardato in vendita",
+    "id": "ML-383",
+    "slug": "ml-383",
+    "title": "Esclusiva mansarda in affitto a Pordenone",
     "visible": true,
     "status": "Disponibile",
-    "transactionType": "vendita",
+    "transactionType": "affitto",
     "propertyType": "Appartamento",
     "publicationDate": null,
     "featuredHome": false,
@@ -8059,9 +8059,9 @@
       "address": null,
       "showAddress": false
     },
-    "price": 625000,
+    "price": null,
     "priceOnRequest": false,
-    "monthlyRent": null,
+    "monthlyRent": 2200,
     "monthlyCondoFees": null,
     "surface": 150,
     "bedrooms": 3,
@@ -8071,7 +8071,7 @@
     "constructionYear": 2026,
     "energy": {
       "class": "A4",
-      "ipe": 1.25
+      "ipe": 29.53
     },
     "garage": false,
     "garageType": null,
@@ -8091,264 +8091,280 @@
     "photovoltaic": false,
     "pool": false,
     "heating": "Centralizzato",
-    "otherFeatures": [],
-    "shortDescription": "Appartamento, a Pordenone, 150 m².",
-    "description": "All'interno di un elegante palazzo Liberty di metà '900, oggetto di un completo e raffinato intervento di ristrutturazione green, proponiamo in vendita un'esclusiva mansarda al terzo piano (nuova, mai abitata, primo ingresso).\nGli ambienti, attualmente privi di arredo, offrono la rara opportunità di personalizzare le finiture e gli spazi interni secondo il proprio stile.\nComposizione interna: Ingresso, luminoso soggiorno con sala da pranzo e cucina separabile (o trasformabile in moderno open space con isola/penisola), disimpegno, camera matrimoniale, seconda camera singola e terza camera matrimoniale con bagno padronale en-suite. Secondo ampio bagno finestrato. , completano la proprietà una cantina al piano terra ed un posto auto di proprietà.\nClasse Energetica: A4 (EPgl, nren: 29,53 kWh/m² anno) – massimo risparmio ed efficienza abitativa.\nSoluzione unica di alto profilo per chi cerca il fascino del centro e le prestazioni di una costruzione di ultima generazione.",
+    "otherFeatures": [
+      "Canone mensile € 2.200 + IVA",
+      "Palazzo Liberty di metà 900",
+      "Ristrutturazione green",
+      "Mansarda al terzo piano",
+      "Nuova, mai abitata, primo ingresso",
+      "Non arredato",
+      "Soggiorno con sala da pranzo",
+      "Cucina separabile o open space",
+      "Due camere matrimoniali",
+      "Bagno padronale en-suite",
+      "Camera singola",
+      "Secondo bagno finestrato",
+      "Cantina al piano terra",
+      "Posto auto di proprietà",
+      "Classe energetica A4"
+    ],
+    "shortDescription": "Esclusiva mansarda nuova in affitto a Pordenone, al terzo piano di un palazzo Liberty, con tre camere, due bagni, cantina e posto auto. € 2.200 + IVA al mese.",
+    "description": "All'interno di un elegante palazzo Liberty di metà '900, oggetto di un completo e raffinato intervento di ristrutturazione green, proponiamo in affitto un'esclusiva mansarda al terzo piano, nuova, mai abitata e in primo ingresso.\n\nGli ambienti, attualmente privi di arredo, offrono la possibilità di personalizzare gli spazi interni secondo il proprio gusto e le proprie esigenze abitative.\n\nComposizione interna: ingresso; luminoso soggiorno con sala da pranzo e cucina separabile, trasformabile in un moderno open space con isola o penisola; disimpegno; due camere matrimoniali, di cui una con bagno padronale en-suite; una camera singola; secondo ampio bagno finestrato.\n\nCompletano la proprietà una cantina al piano terra e un posto auto di proprietà.\n\nClasse energetica A4 (EPgl,nren 29,53 kWh/m² anno), garanzia di elevata efficienza energetica e comfort abitativo.\n\nUna soluzione esclusiva e di alto profilo, ideale per chi desidera coniugare il fascino del centro storico con il comfort e le prestazioni di un'abitazione di ultima generazione.\n\nCanone di locazione mensile: € 2.200 + IVA.",
     "videoUrl": null,
     "seo": {
       "title": null,
       "description": null
     },
     "coverImage": {
-      "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-558/01.webp",
-      "alt": "Splendido Appartamento mansardato in vendita",
+      "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/01.webp",
+      "alt": "Esclusiva mansarda in affitto a Pordenone",
       "width": 1500,
       "height": 2000
     },
     "images": [
       {
-        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-558/01.webp",
-        "alt": "Splendido Appartamento mansardato in vendita",
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/01.webp",
+        "alt": "Esclusiva mansarda in affitto a Pordenone",
         "width": 1500,
         "height": 2000
       },
       {
-        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-558/02.webp",
-        "alt": "Splendido Appartamento mansardato in vendita",
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/02.webp",
+        "alt": "Esclusiva mansarda in affitto a Pordenone",
         "width": 1500,
         "height": 2000
       },
       {
-        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-558/03.webp",
-        "alt": "Splendido Appartamento mansardato in vendita",
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/03.webp",
+        "alt": "Esclusiva mansarda in affitto a Pordenone",
         "width": 2000,
         "height": 1500
       },
       {
-        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-558/04.webp",
-        "alt": "Splendido Appartamento mansardato in vendita",
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/04.webp",
+        "alt": "Esclusiva mansarda in affitto a Pordenone",
         "width": 2000,
         "height": 1500
       },
       {
-        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-558/05.webp",
-        "alt": "Splendido Appartamento mansardato in vendita",
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/05.webp",
+        "alt": "Esclusiva mansarda in affitto a Pordenone",
         "width": 2000,
         "height": 1500
       },
       {
-        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-558/06.webp",
-        "alt": "Splendido Appartamento mansardato in vendita",
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/06.webp",
+        "alt": "Esclusiva mansarda in affitto a Pordenone",
         "width": 2000,
         "height": 1500
       },
       {
-        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-558/07.webp",
-        "alt": "Splendido Appartamento mansardato in vendita",
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/07.webp",
+        "alt": "Esclusiva mansarda in affitto a Pordenone",
         "width": 2000,
         "height": 1500
       },
       {
-        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-558/08.webp",
-        "alt": "Splendido Appartamento mansardato in vendita",
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/08.webp",
+        "alt": "Esclusiva mansarda in affitto a Pordenone",
         "width": 2000,
         "height": 1500
       },
       {
-        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-558/09.webp",
-        "alt": "Splendido Appartamento mansardato in vendita",
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/09.webp",
+        "alt": "Esclusiva mansarda in affitto a Pordenone",
         "width": 1500,
         "height": 2000
       },
       {
-        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-558/10.webp",
-        "alt": "Splendido Appartamento mansardato in vendita",
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/10.webp",
+        "alt": "Esclusiva mansarda in affitto a Pordenone",
         "width": 1500,
         "height": 2000
       },
       {
-        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-558/11.webp",
-        "alt": "Splendido Appartamento mansardato in vendita",
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/11.webp",
+        "alt": "Esclusiva mansarda in affitto a Pordenone",
         "width": 1500,
         "height": 2000
       },
       {
-        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-558/12.webp",
-        "alt": "Splendido Appartamento mansardato in vendita",
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/12.webp",
+        "alt": "Esclusiva mansarda in affitto a Pordenone",
         "width": 1500,
         "height": 2000
       },
       {
-        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-558/13.webp",
-        "alt": "Splendido Appartamento mansardato in vendita",
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/13.webp",
+        "alt": "Esclusiva mansarda in affitto a Pordenone",
         "width": 1500,
         "height": 2000
       },
       {
-        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-558/14.webp",
-        "alt": "Splendido Appartamento mansardato in vendita",
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/14.webp",
+        "alt": "Esclusiva mansarda in affitto a Pordenone",
         "width": 1500,
         "height": 2000
       },
       {
-        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-558/15.webp",
-        "alt": "Splendido Appartamento mansardato in vendita",
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/15.webp",
+        "alt": "Esclusiva mansarda in affitto a Pordenone",
         "width": 1500,
         "height": 2000
       },
       {
-        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-558/16.webp",
-        "alt": "Splendido Appartamento mansardato in vendita",
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/16.webp",
+        "alt": "Esclusiva mansarda in affitto a Pordenone",
         "width": 1500,
         "height": 2000
       },
       {
-        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-558/17.webp",
-        "alt": "Splendido Appartamento mansardato in vendita",
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/17.webp",
+        "alt": "Esclusiva mansarda in affitto a Pordenone",
         "width": 2000,
         "height": 1500
       },
       {
-        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-558/18.webp",
-        "alt": "Splendido Appartamento mansardato in vendita",
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/18.webp",
+        "alt": "Esclusiva mansarda in affitto a Pordenone",
         "width": 2000,
         "height": 1500
       },
       {
-        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-558/19.webp",
-        "alt": "Splendido Appartamento mansardato in vendita",
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/19.webp",
+        "alt": "Esclusiva mansarda in affitto a Pordenone",
         "width": 1500,
         "height": 2000
       },
       {
-        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-558/20.webp",
-        "alt": "Splendido Appartamento mansardato in vendita",
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/20.webp",
+        "alt": "Esclusiva mansarda in affitto a Pordenone",
         "width": 1500,
         "height": 2000
       },
       {
-        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-558/21.webp",
-        "alt": "Splendido Appartamento mansardato in vendita",
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/21.webp",
+        "alt": "Esclusiva mansarda in affitto a Pordenone",
         "width": 1500,
         "height": 2000
       },
       {
-        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-558/22.webp",
-        "alt": "Splendido Appartamento mansardato in vendita",
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/22.webp",
+        "alt": "Esclusiva mansarda in affitto a Pordenone",
         "width": 1500,
         "height": 2000
       },
       {
-        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-558/23.webp",
-        "alt": "Splendido Appartamento mansardato in vendita",
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/23.webp",
+        "alt": "Esclusiva mansarda in affitto a Pordenone",
         "width": 1500,
         "height": 2000
       },
       {
-        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-558/24.webp",
-        "alt": "Splendido Appartamento mansardato in vendita",
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/24.webp",
+        "alt": "Esclusiva mansarda in affitto a Pordenone",
         "width": 1500,
         "height": 2000
       },
       {
-        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-558/25.webp",
-        "alt": "Splendido Appartamento mansardato in vendita",
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/25.webp",
+        "alt": "Esclusiva mansarda in affitto a Pordenone",
         "width": 1500,
         "height": 2000
       },
       {
-        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-558/26.webp",
-        "alt": "Splendido Appartamento mansardato in vendita",
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/26.webp",
+        "alt": "Esclusiva mansarda in affitto a Pordenone",
         "width": 1500,
         "height": 2000
       },
       {
-        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-558/27.webp",
-        "alt": "Splendido Appartamento mansardato in vendita",
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/27.webp",
+        "alt": "Esclusiva mansarda in affitto a Pordenone",
         "width": 1500,
         "height": 2000
       },
       {
-        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-558/28.webp",
-        "alt": "Splendido Appartamento mansardato in vendita",
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/28.webp",
+        "alt": "Esclusiva mansarda in affitto a Pordenone",
         "width": 1500,
         "height": 2000
       },
       {
-        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-558/29.webp",
-        "alt": "Splendido Appartamento mansardato in vendita",
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/29.webp",
+        "alt": "Esclusiva mansarda in affitto a Pordenone",
         "width": 1500,
         "height": 2000
       },
       {
-        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-558/30.webp",
-        "alt": "Splendido Appartamento mansardato in vendita",
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/30.webp",
+        "alt": "Esclusiva mansarda in affitto a Pordenone",
         "width": 1500,
         "height": 2000
       },
       {
-        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-558/31.webp",
-        "alt": "Splendido Appartamento mansardato in vendita",
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/31.webp",
+        "alt": "Esclusiva mansarda in affitto a Pordenone",
         "width": 1500,
         "height": 2000
       },
       {
-        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-558/32.webp",
-        "alt": "Splendido Appartamento mansardato in vendita",
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/32.webp",
+        "alt": "Esclusiva mansarda in affitto a Pordenone",
         "width": 1500,
         "height": 2000
       },
       {
-        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-558/33.webp",
-        "alt": "Splendido Appartamento mansardato in vendita",
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/33.webp",
+        "alt": "Esclusiva mansarda in affitto a Pordenone",
         "width": 1500,
         "height": 2000
       },
       {
-        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-558/34.webp",
-        "alt": "Splendido Appartamento mansardato in vendita",
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/34.webp",
+        "alt": "Esclusiva mansarda in affitto a Pordenone",
         "width": 1500,
         "height": 2000
       },
       {
-        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-558/35.webp",
-        "alt": "Splendido Appartamento mansardato in vendita",
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/35.webp",
+        "alt": "Esclusiva mansarda in affitto a Pordenone",
         "width": 1500,
         "height": 2000
       },
       {
-        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-558/36.webp",
-        "alt": "Splendido Appartamento mansardato in vendita",
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/36.webp",
+        "alt": "Esclusiva mansarda in affitto a Pordenone",
         "width": 1500,
         "height": 2000
       },
       {
-        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-558/37.webp",
-        "alt": "Splendido Appartamento mansardato in vendita",
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/37.webp",
+        "alt": "Esclusiva mansarda in affitto a Pordenone",
         "width": 2000,
         "height": 1500
       },
       {
-        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-558/38.webp",
-        "alt": "Splendido Appartamento mansardato in vendita",
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/38.webp",
+        "alt": "Esclusiva mansarda in affitto a Pordenone",
         "width": 2000,
         "height": 1500
       },
       {
-        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-558/39.webp",
-        "alt": "Splendido Appartamento mansardato in vendita",
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/39.webp",
+        "alt": "Esclusiva mansarda in affitto a Pordenone",
         "width": 1500,
         "height": 2000
       },
       {
-        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-558/40.webp",
-        "alt": "Splendido Appartamento mansardato in vendita",
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/40.webp",
+        "alt": "Esclusiva mansarda in affitto a Pordenone",
         "width": 2000,
         "height": 1500
       },
       {
-        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/a-558/41.webp",
-        "alt": "Splendido Appartamento mansardato in vendita",
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/41.webp",
+        "alt": "Esclusiva mansarda in affitto a Pordenone",
         "width": 2000,
         "height": 1500
       }
