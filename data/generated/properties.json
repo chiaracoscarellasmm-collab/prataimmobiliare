@@ -8061,7 +8061,7 @@
     },
     "price": null,
     "priceOnRequest": false,
-    "monthlyRent": 2200,
+    "monthlyRent": 2300,
     "monthlyCondoFees": null,
     "surface": 150,
     "bedrooms": 3,
@@ -8092,7 +8092,7 @@
     "pool": false,
     "heating": "Centralizzato",
     "otherFeatures": [
-      "Canone mensile € 2.200 + IVA",
+      "Canone mensile € 2.300 IVA inclusa",
       "Palazzo Liberty di metà 900",
       "Ristrutturazione green",
       "Mansarda al terzo piano",
@@ -8108,8 +8108,8 @@
       "Posto auto di proprietà",
       "Classe energetica A4"
     ],
-    "shortDescription": "Esclusiva mansarda nuova in affitto a Pordenone, al terzo piano di un palazzo Liberty, con tre camere, due bagni, cantina e posto auto. € 2.200 + IVA al mese.",
-    "description": "All'interno di un elegante palazzo Liberty di metà '900, oggetto di un completo e raffinato intervento di ristrutturazione green, proponiamo in affitto un'esclusiva mansarda al terzo piano, nuova, mai abitata e in primo ingresso.\n\nGli ambienti, attualmente privi di arredo, offrono la possibilità di personalizzare gli spazi interni secondo il proprio gusto e le proprie esigenze abitative.\n\nComposizione interna: ingresso; luminoso soggiorno con sala da pranzo e cucina separabile, trasformabile in un moderno open space con isola o penisola; disimpegno; due camere matrimoniali, di cui una con bagno padronale en-suite; una camera singola; secondo ampio bagno finestrato.\n\nCompletano la proprietà una cantina al piano terra e un posto auto di proprietà.\n\nClasse energetica A4 (EPgl,nren 29,53 kWh/m² anno), garanzia di elevata efficienza energetica e comfort abitativo.\n\nUna soluzione esclusiva e di alto profilo, ideale per chi desidera coniugare il fascino del centro storico con il comfort e le prestazioni di un'abitazione di ultima generazione.\n\nCanone di locazione mensile: € 2.200 + IVA.",
+    "shortDescription": "Esclusiva mansarda nuova in affitto a Pordenone, al terzo piano di un palazzo Liberty, con tre camere, due bagni, cantina e posto auto. € 2.300 al mese, IVA inclusa.",
+    "description": "All'interno di un elegante palazzo Liberty di metà '900, oggetto di un completo e raffinato intervento di ristrutturazione green, proponiamo in affitto un'esclusiva mansarda al terzo piano, nuova, mai abitata e in primo ingresso.\n\nGli ambienti, attualmente privi di arredo, offrono la possibilità di personalizzare gli spazi interni secondo il proprio gusto e le proprie esigenze abitative.\n\nComposizione interna: ingresso; luminoso soggiorno con sala da pranzo e cucina separabile, trasformabile in un moderno open space con isola o penisola; disimpegno; due camere matrimoniali, di cui una con bagno padronale en-suite; una camera singola; secondo ampio bagno finestrato.\n\nCompletano la proprietà una cantina al piano terra e un posto auto di proprietà.\n\nClasse energetica A4 (EPgl,nren 29,53 kWh/m² anno), garanzia di elevata efficienza energetica e comfort abitativo.\n\nUna soluzione esclusiva e di alto profilo, ideale per chi desidera coniugare il fascino del centro storico con il comfort e le prestazioni di un'abitazione di ultima generazione.\n\nCanone di locazione mensile: € 2.300 IVA inclusa.",
     "videoUrl": null,
     "seo": {
       "title": null,
@@ -8118,33 +8118,33 @@
     "coverImage": {
       "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/01.webp",
       "alt": "Esclusiva mansarda in affitto a Pordenone",
-      "width": 1500,
-      "height": 2000
+      "width": 1448,
+      "height": 1086
     },
     "images": [
       {
         "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/01.webp",
         "alt": "Esclusiva mansarda in affitto a Pordenone",
-        "width": 1500,
-        "height": 2000
+        "width": 1448,
+        "height": 1086
       },
       {
         "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/02.webp",
         "alt": "Esclusiva mansarda in affitto a Pordenone",
-        "width": 1500,
-        "height": 2000
+        "width": 1448,
+        "height": 1086
       },
       {
         "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/03.webp",
         "alt": "Esclusiva mansarda in affitto a Pordenone",
-        "width": 2000,
-        "height": 1500
+        "width": 1500,
+        "height": 2000
       },
       {
         "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/04.webp",
         "alt": "Esclusiva mansarda in affitto a Pordenone",
-        "width": 2000,
-        "height": 1500
+        "width": 1500,
+        "height": 2000
       },
       {
         "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/05.webp",
@@ -8173,14 +8173,14 @@
       {
         "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/09.webp",
         "alt": "Esclusiva mansarda in affitto a Pordenone",
-        "width": 1500,
-        "height": 2000
+        "width": 2000,
+        "height": 1500
       },
       {
         "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/10.webp",
         "alt": "Esclusiva mansarda in affitto a Pordenone",
-        "width": 1500,
-        "height": 2000
+        "width": 2000,
+        "height": 1500
       },
       {
         "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/11.webp",
@@ -8221,26 +8221,26 @@
       {
         "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/17.webp",
         "alt": "Esclusiva mansarda in affitto a Pordenone",
-        "width": 2000,
-        "height": 1500
+        "width": 1500,
+        "height": 2000
       },
       {
         "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/18.webp",
         "alt": "Esclusiva mansarda in affitto a Pordenone",
-        "width": 2000,
-        "height": 1500
+        "width": 1500,
+        "height": 2000
       },
       {
         "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/19.webp",
         "alt": "Esclusiva mansarda in affitto a Pordenone",
-        "width": 1500,
-        "height": 2000
+        "width": 2000,
+        "height": 1500
       },
       {
         "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/20.webp",
         "alt": "Esclusiva mansarda in affitto a Pordenone",
-        "width": 1500,
-        "height": 2000
+        "width": 2000,
+        "height": 1500
       },
       {
         "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/21.webp",
@@ -8341,20 +8341,20 @@
       {
         "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/37.webp",
         "alt": "Esclusiva mansarda in affitto a Pordenone",
-        "width": 2000,
-        "height": 1500
+        "width": 1500,
+        "height": 2000
       },
       {
         "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/38.webp",
         "alt": "Esclusiva mansarda in affitto a Pordenone",
-        "width": 2000,
-        "height": 1500
+        "width": 1500,
+        "height": 2000
       },
       {
         "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/39.webp",
         "alt": "Esclusiva mansarda in affitto a Pordenone",
-        "width": 1500,
-        "height": 2000
+        "width": 2000,
+        "height": 1500
       },
       {
         "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/40.webp",
@@ -8364,6 +8364,18 @@
       },
       {
         "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/41.webp",
+        "alt": "Esclusiva mansarda in affitto a Pordenone",
+        "width": 1500,
+        "height": 2000
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/42.webp",
+        "alt": "Esclusiva mansarda in affitto a Pordenone",
+        "width": 2000,
+        "height": 1500
+      },
+      {
+        "src": "https://pub-8bd8bc4abefe419790c3af9523ac4876.r2.dev/immobili/ml-383/43.webp",
         "alt": "Esclusiva mansarda in affitto a Pordenone",
         "width": 2000,
         "height": 1500
